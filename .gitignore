@@ -1,0 +1,11 @@
+# Python garbage
+__pycache__/
+*.py[cod]
+.venv/
+
+# C++ garbage
+*.o
+*.obj
+*.exe
+*.dll
+.vscode/
